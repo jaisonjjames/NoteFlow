@@ -1,0 +1,62 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --primary: 210 6% 19%; /* Deep Charcoal #2E3134 equivalent */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 196 13% 58%; /* Muted Blue-Grey #8699A0 equivalent */
+    --secondary-foreground: 0 0% 10%;
+    --muted: 210 6% 96%;
+    --muted-foreground: 210 6% 45%;
+    --accent: 196 13% 90%;
+    --accent-foreground: 210 6% 19%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 210 6% 19%;
+    --radius: 0px;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 210 6% 19%;
+    --sidebar-primary: 210 6% 19%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 210 6% 94%;
+    --sidebar-accent-foreground: 210 6% 19%;
+    --sidebar-border: 0 0% 92%;
+    --sidebar-ring: 210 6% 19%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-accent;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline font-semibold tracking-tight;
+  }
+  p, div, span, input, textarea {
+    @apply font-body;
+  }
+}
+
+/* Digital Paper Aesthetic - Remove Shadows */
+.shadow-sm, .shadow, .shadow-md, .shadow-lg, .shadow-xl, .shadow-2xl {
+  box-shadow: none !important;
+}
+
+/* Thin 1px borders */
+.border {
+  border-width: 1px !important;
+}

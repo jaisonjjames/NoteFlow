@@ -1,0 +1,76 @@
+This Product Requirements Document (PRD) outlines the vision for **NoteFlow**, a minimalist note-taking application designed for clarity, speed, and AI-enhanced organization.
+
+---
+
+## 1. Product Overview
+**NoteFlow** is a clean, minimalist note-taking app that strips away visual clutter to focus on the writing experience. It leverages AI to handle the "heavy lifting" of organization—specifically through automatic summarization and intelligent tagging—while using Firebase for a robust, real-time backend.
+
+---
+
+## 2. Target Audience
+* **Minimalists:** Users who find traditional note apps (Evernote, Notion) too bloated.
+* **Knowledge Workers:** Professionals needing quick captures with automated organization.
+* **Developers/Tech Enthusiasts:** Users who appreciate a clean, "code-editor" aesthetic.
+
+---
+
+## 3. Functional Requirements
+
+### 3.1 Core Note Management (CRUD)
+* **Create:** A distraction-free markdown or plain text editor.
+* **View:** A searchable list view and a full-screen reading mode.
+* **Edit:** Real-time auto-saving to the cloud.
+* **Delete:** Ability to archive or permanently delete notes.
+
+### 3.2 Tagging System
+* **Manual Tags:** Users can add multiple tags to any note.
+* **Filter by Tag:** A sidebar or header navigation to filter the note list by specific tags.
+
+### 3.3 AI Features (The "Smart" Layer)
+* **Auto-Summarization:** A one-click (or automatic) feature that generates a 2-3 sentence summary at the top of long-form notes.
+* **Intelligent Tag Suggestions:** As the user writes, the AI analyzes the content and suggests 3-5 relevant tags to ensure consistent organization.
+
+---
+
+## 4. Technical Stack
+
+| Component | Technology | Rationale |
+| :--- | :--- | :--- |
+| **Frontend** | React / Next.js | Fast rendering and excellent state management for editors. |
+| **Database** | **Firebase Firestore** | NoSQL structure ideal for JSON-like note objects and real-time syncing. |
+| **Auth** | **Firebase Auth** | Simple implementation for Google/Email login. |
+| **AI Engine** | Gemini API / OpenAI | To process text for summarization and entity extraction (tags). |
+
+---
+
+## 5. Design & User Experience (UX)
+The visual direction is **"Digital Paper."** * **Palette:** Pure Black (`#000000`), Pure White (`#FFFFFF`), and subtle Greys for borders.
+* **Texture:** High-contrast typography (Serif for reading, Sans-serif for UI) with a slight "paper-like" grain or subtle texture in the background.
+* **UI Elements:** * Thin 1px borders.
+    * Zero drop shadows.
+    * Iconography: Minimalist line icons.
+
+---
+
+## 6. Data Schema (Firestore)
+```json
+{
+  "notes": {
+    "note_id": {
+      "title": "Project Alpha",
+      "content": "Full body text here...",
+      "summary": "AI generated summary...",
+      "tags": ["work", "strategy"],
+      "createdAt": "timestamp",
+      "userId": "auth_uid"
+    }
+  }
+}
+```
+
+---
+
+## 7. Success Metrics
+* **User Retention:** Percentage of users who create more than 5 notes in their first week.
+* **AI Engagement:** Frequency of "Auto-tag" acceptance vs. manual entry.
+* **Performance:** Note load times under 200ms using Firebase listeners.

@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "noteflow-logo",
+      "description": "Minimalist quill icon",
+      "imageUrl": "https://picsum.photos/seed/noteflow/200/200",
+      "imageHint": "minimalist quill"
+    }
+  ]
+}
